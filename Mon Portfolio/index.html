@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <!-- <link rel="stylesheet" href="media-query.css"> -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" />
+    <script src="script.js" defer></script>
+    <title>MON PORTFOLIO</title>
+    
+</head>
+<body>
+    
+        <nav class="black">
+            <div class="nom"><span class="blue">MEMONG </span> DORINE</div>
+            
+            <div class="links">
+                <input type="checkbox" name="toggle" id="toggle">
+                <label for="toggle"><span class="bi bi-list"></span><span class="bi bi-chevron-contract"></span></label>
+                <div class="a">
+                    <a href="#me">Accueil</a>
+                    <a href="#description">A propos</a>
+                    <a href="#projets">Projets</a>
+                    <a href="#competences">Compétences</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+        </nav>
+        <main>
+            <section id="me" class="white  section">
+                <div class="infos">
+                    <p>
+                        Je suis <span class="blue">Dorine</span>, Développeur front en devenir. Passionée par le web et le design !
+                    </p>
+                    <a href="#projets">Voir mes projets</a>
+                </div>
+                <!-- <div class="infos"> -->
+                    <img src="image/cv-img.jpg" alt="">
+                <!-- </div> -->
+            </section>
+            <section id="description" class="grey  section">
+                <header>A propos</header>
+                <div class="container">
+                    <div class="details">
+                        <p>Je m'appelle <span class="blue">Dorine</span>, et je suis passionnée par la création de sites modernes et interactifs</p>
+                        <p>Je suis actuellement étudiante en <span>developpement et design pour des sites web</span> et je cherche à améliorer mes compétences en JavaScript, HTML et CSS.</p>
+                        <p>J'aime transformer mes idées en projets concrets et experimenter avec de nouvelles technologies.</p>
+                        <a href="cv/CV_Fred (1).pdf" download="CV_Dorine.pdf">Télécharger mon CV</a>
+                    </div>
+                    <div class="img">
+                        <img src="image/Snapchat-1268459184.jpg" alt="">
+                    </div>
+                </div>
+            </section>
+            <section id="projets" class="white section">
+                <header>Mes Projets</header>
+                <div class="container">
+                    <div class="card">
+                        <p>Un site web de vente de jus naturel.</p>
+                        <div class="view">
+                            <span>#html, #css,</span>
+                            <a href="https://brifresh237.wuaze.com/" target="_blank">Voir</a>
+                        </div>
+                </div>
+            </section>
+            <section id="competences" class="grey section">
+                <header style="color: var(--black);">Mes compétences</header>
+                <div class="container">
+                    <div class="card">
+                        <p>Soft skills</p>
+                        <div class="progress">
+                            <div class="progressbar">
+                                <span>Gestion de projets</span>
+                                <div class="percent">
+                                    <div class="blue p1" data-width="80"></div>
+                                </div>
+                            </div>
+                            <div class="progressbar">
+                                <span>UX/UI Design</span>
+                                <div class="percent">
+                                    <div class="blue p2" data-width="75"></div>
+                                </div>
+                            </div>
+                            <div class="progressbar">
+                                <span>Adaptatibilité</span>
+                                <div class="percent">
+                                    <div class="blue p3" data-width="87"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <p>Hard skills</p>
+                        <div class="progress">
+                            <div class="progressbar">
+                                <span>HTML</span>
+                                <div class="percent">
+                                    <div class="blue p4" data-width="65"></div>
+                                </div>
+                            </div>
+                            <div class="progressbar">
+                                <span>CSS</span>
+                                <div class="percent">
+                                    <div class="blue p5" data-width="45"></div>
+                                </div>
+                            </div>
+                            <div class="progressbar">
+                                <span>JavaScript</span>
+                                <div class="percent">
+                                    <div class="blue p6" data-width="15"></div>
+                                </div>
+                            </div>
+                            <div class="progressbar">
+                                <span>Java</span>
+                                <div class="percent">
+                                    <div class="blue p7" data-width="12"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="contact"  class="black section">
+                <div class="head">
+                    <span class="big">Vous avez un <span class="blue">projet à designer en tête ?</span></span>
+                    <span class="small">N'hésitez pas à <span class="blue">me contacter</span></span>
+                </div>
+                <form id="form" action="" method="post">
+                    <fieldset>
+                        <label for="prenom">
+                            Votre Prénom
+                            <input type="text" name="" id="prenom" required placeholder="prenom">
+                        </label>
+                        <label for="nom">
+                            Votre Nom
+                            <input type="text" name="" id="nom" required placeholder="nom">
+                        </label>
+                    </fieldset>
+                    <label for="sujet" class="diff">
+                        Votre Sujet
+                        <input type="text" name="" id="sujet" required placeholder="description">
+                    </label>
+                    <label for="message" class="diff">
+                        <textarea name="" id="message" placeholder="Votre message ici" required></textarea>
+                    </label>
+                    <input type="submit" value="ENVOYER">
+                </form>
+            </section>
+        </main>
+        <footer>
+            <div class="design">
+                <p>Designé par <span class="blue">Dorine</span> avec HTML and CSS</p>
+            </div>
+            <div class="right">
+                <p>Tous droits réservés &copy; 2025.</p>
+            </div>
+        </footer>
+    </body>
+    </html>
+    
+    
+    
+    
+    
+    
+
+
+    </nav>
+</body>
+</html>
